@@ -99,7 +99,7 @@ export function About() {
             <div className="relative rounded-[2rem] overflow-hidden shadow-elevated aspect-[4/5]">
               <img
                 src={portrait}
-                alt="Notebook com a logo de Jeyce Menezes, psicóloga, no consultório"
+                alt="Jeyce Menezes, psicóloga, sorrindo com a mão apoiada no queixo diante de um jardim vertical"
                 className="h-full w-full object-cover"
                 loading="lazy"
               />

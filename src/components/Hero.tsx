@@ -25,7 +25,7 @@ export function Hero() {
           <img
             src={heroImg}
             alt="Jeyce Menezes, psicóloga clínica — atendimento presencial em Juiz de Fora e online"
-            className="h-full w-full object-cover object-[60%_center] md:object-center"
+            className="h-full w-full object-cover object-center md:object-[66%_center]"
             loading="eager"
           />
         </picture>
