@@ -8,7 +8,6 @@ import { Manifesto } from "@/components/Manifesto";
 import { Navbar } from "@/components/Navbar";
 import { Services } from "@/components/Services";
 import { Testimonials } from "@/components/Testimonials";
-import { WelcomePopup } from "@/components/WelcomePopup";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { Analytics } from "@vercel/analytics/react";
 
@@ -28,7 +27,6 @@ export function App() {
       <Contact />
       <Footer />
       <WhatsAppFloat />
-      <WelcomePopup />
       <Analytics />
     </main>
   );
