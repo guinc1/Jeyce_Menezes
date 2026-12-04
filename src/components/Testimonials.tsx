@@ -122,12 +122,17 @@ export function Testimonials() {
   }, [paused, goNext]);
 
   return (
-    <section className="relative py-28 md:py-40 overflow-hidden">
+    <section
+      id="depoimentos"
+      aria-labelledby="depoimentos-titulo"
+      className="relative py-28 md:py-40 overflow-hidden"
+    >
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[80vw] h-[60vw] bg-gradient-glow pointer-events-none" />
       <div className="relative mx-auto max-w-7xl px-6 md:px-10">
         <SectionHeader eyebrow="Depoimentos" index="05" className="mb-14 md:mb-20" />
 
         <motion.h2
+          id="depoimentos-titulo"
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
@@ -177,9 +182,9 @@ export function Testimonials() {
                       <span className="font-display text-6xl text-accent/15 leading-none select-none block -mb-4 mt-1">
                         &ldquo;
                       </span>
-                      <p className="font-display italic text-lg md:text-xl leading-[1.3] text-foreground">
+                      <blockquote className="font-display italic text-lg md:text-xl leading-[1.3] text-foreground">
                         {t.quote}
-                      </p>
+                      </blockquote>
                     </div>
                     <div className="relative z-10 flex items-baseline gap-4 pt-6 border-t border-border/60">
                       <span className="font-display text-xs text-accent-gradient tabular-nums shrink-0">

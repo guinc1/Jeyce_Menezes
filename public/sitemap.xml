@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Landing page de página única. Ao definir o domínio, troque o loc por https://dominio.com/ -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<!-- Página única. Atualize o lastmod sempre que mudar conteúdo, imagens ou dados estruturados. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.jeycepsi.com.br/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.jeycepsi.com.br/jeyce-menezes-psicologa-juiz-de-fora.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jeycepsi.com.br/og-jeyce-menezes-psicologa.jpg</image:loc>
+    </image:image>
   </url>
 </urlset>

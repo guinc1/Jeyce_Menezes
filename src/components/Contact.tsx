@@ -22,7 +22,11 @@ const infos = [
 
 export function Contact() {
   return (
-    <section id="contato" className="relative py-28 md:py-40 px-6 md:px-10 overflow-hidden">
+    <section
+      id="contato"
+      aria-labelledby="contato-titulo"
+      className="relative py-28 md:py-40 px-6 md:px-10 overflow-hidden"
+    >
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[80vw] h-[60vw] bg-gradient-glow pointer-events-none" />
       <div className="relative mx-auto max-w-7xl">
         <SectionHeader eyebrow="Contato" index="07" className="mb-14 md:mb-20" />
@@ -36,7 +40,10 @@ export function Contact() {
             transition={{ duration: 1, ease }}
             className="md:col-span-7"
           >
-            <h2 className="font-display text-4xl md:text-6xl leading-[1.02] text-foreground mb-6">
+            <h2
+              id="contato-titulo"
+              className="font-display text-4xl md:text-6xl leading-[1.02] text-foreground mb-6"
+            >
               O primeiro passo
               <br />
               <span className="italic font-light text-accent-gradient">é uma conversa.</span>
@@ -69,7 +76,9 @@ export function Contact() {
             transition={{ duration: 1, delay: 0.1, ease }}
             className="md:col-span-5 glass-card accent-border p-2"
           >
-            <div className="relative z-10 divide-y divide-border">
+            {/* <address> marca os dados de contato do consultório (endereço, online, horários).
+                not-italic anula o itálico padrão do navegador para essa tag. */}
+            <address className="relative z-10 divide-y divide-border not-italic">
               {infos.map(({ icon: Icon, title, text, href }) => {
                 const inner = (
                   <>
@@ -109,7 +118,7 @@ export function Contact() {
                   </div>
                 );
               })}
-            </div>
+            </address>
           </motion.div>
         </div>
       </div>

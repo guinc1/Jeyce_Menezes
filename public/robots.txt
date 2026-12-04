@@ -1,6 +1,12 @@
+# https://www.jeycepsi.com.br/robots.txt
+#
+# O site inteiro pode ser rastreado por buscadores (Google, Bing...) e por
+# assistentes e buscadores de IA (ChatGPT, Claude, Perplexity, Gemini, Copilot,
+# Apple...). O grupo "*" vale para todos eles: um robô só ignora este grupo se
+# houver um grupo com o nome dele, então NÃO crie grupos por robô sem repetir
+# as regras aqui de baixo.
+
 User-agent: *
 Allow: /
 
-# Quando o domínio final existir, use URL absoluta aqui:
-# Sitemap: https://dominio.com/sitemap.xml
-Sitemap: /sitemap.xml
+Sitemap: https://www.jeycepsi.com.br/sitemap.xml

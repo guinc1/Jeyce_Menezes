@@ -14,7 +14,11 @@ const pilares = [
 
 export function Approach() {
   return (
-    <section id="abordagem" className="relative py-28 md:py-40 px-6 md:px-10 overflow-hidden">
+    <section
+      id="abordagem"
+      aria-labelledby="abordagem-titulo"
+      className="relative py-28 md:py-40 px-6 md:px-10 overflow-hidden"
+    >
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[80vw] h-[60vw] bg-gradient-glow pointer-events-none" />
       <div className="relative mx-auto max-w-7xl">
         <SectionHeader eyebrow="Abordagem" index="03" className="mb-14 md:mb-20" />
@@ -27,7 +31,10 @@ export function Approach() {
             transition={{ duration: 1, ease }}
             className="md:col-span-5 md:sticky md:top-28"
           >
-            <h2 className="font-display text-4xl md:text-5xl leading-[1.05] text-foreground">
+            <h2
+              id="abordagem-titulo"
+              className="font-display text-4xl md:text-5xl leading-[1.05] text-foreground"
+            >
               Onde o que você sente
               <br />
               <span className="italic font-light text-accent-gradient">deixa de ser peso</span>
@@ -70,9 +77,9 @@ export function Approach() {
           >
             Pilares da atuação
           </motion.p>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-px">
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-px">
             {pilares.map((pilar, i) => (
-              <motion.div
+              <motion.li
                 key={pilar}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -86,9 +93,9 @@ export function Approach() {
                 <span className="text-base md:text-lg font-light text-foreground leading-snug transition-colors group-hover:text-accent-gradient">
                   {pilar}
                 </span>
-              </motion.div>
+              </motion.li>
             ))}
-          </div>
+          </ul>
         </div>
       </div>
     </section>

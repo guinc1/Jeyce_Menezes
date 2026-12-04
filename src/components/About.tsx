@@ -14,6 +14,7 @@ export function About() {
   return (
     <section
       id="sobre"
+      aria-labelledby="sobre-titulo"
       className="relative py-28 md:py-40 px-6 md:px-10 bg-secondary/30 overflow-hidden"
     >
       {/* decorative glow */}
@@ -31,7 +32,10 @@ export function About() {
             transition={{ duration: 1, ease }}
             className="md:col-span-7 order-2 md:order-1"
           >
-            <h2 className="font-display text-4xl md:text-6xl leading-[1.04] text-foreground mb-8">
+            <h2
+              id="sobre-titulo"
+              className="font-display text-4xl md:text-6xl leading-[1.04] text-foreground mb-8"
+            >
               Jeyce Menezes<span className="text-accent-gradient">.</span>
               <br />
               <span className="italic font-light text-3xl md:text-4xl text-muted-foreground">
@@ -68,8 +72,8 @@ export function About() {
               </p>
             </div>
 
-            {/* spec / ficha técnica */}
-            <div className="mt-12 grid sm:grid-cols-3 gap-6 sm:gap-8">
+            {/* spec / ficha técnica — lista de definição (rótulo → valor) */}
+            <dl className="mt-12 grid sm:grid-cols-3 gap-6 sm:gap-8">
               {specs.map((s, i) => (
                 <motion.div
                   key={s.label}
@@ -79,13 +83,13 @@ export function About() {
                   transition={{ duration: 0.6, delay: i * 0.08, ease }}
                   className="pt-4 border-t border-border"
                 >
-                  <div className="text-[10px] tracking-[0.3em] uppercase text-accent-gradient mb-2">
+                  <dt className="text-[10px] tracking-[0.3em] uppercase text-accent-gradient mb-2">
                     {s.label}
-                  </div>
-                  <div className="text-sm text-foreground font-light leading-snug">{s.value}</div>
+                  </dt>
+                  <dd className="text-sm text-foreground font-light leading-snug">{s.value}</dd>
                 </motion.div>
               ))}
-            </div>
+            </dl>
           </motion.div>
 
           {/* RIGHT — portrait with overlapping quote */}
@@ -100,8 +104,11 @@ export function About() {
               <img
                 src={portrait}
                 alt="Jeyce Menezes, psicóloga, sorrindo com a mão apoiada no queixo diante de um jardim vertical"
+                width={960}
+                height={1200}
                 className="h-full w-full object-cover"
                 loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-ink/50 via-transparent to-transparent" />
             </div>
@@ -116,9 +123,9 @@ export function About() {
             >
               <div className="relative z-10">
                 <span className="font-display text-5xl leading-none text-accent-gradient">“</span>
-                <p className="font-display italic text-lg md:text-xl leading-snug text-foreground -mt-3">
+                <blockquote className="font-display italic text-lg md:text-xl leading-snug text-foreground -mt-3">
                   A pessoa, em contato com seu próprio eu, torna-se um ser em processo, capaz de se tornar mais do que ela é.
-                </p>
+                </blockquote>
               </div>
             </motion.figure>
           </motion.div>

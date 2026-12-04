@@ -13,21 +13,25 @@ import { Analytics } from "@vercel/analytics/react";
 
 export function App() {
   return (
-    <main className="min-h-screen bg-background text-foreground antialiased overflow-x-hidden">
+    // Landmarks: <header> (Navbar), <main> só com o conteúdo, <footer> fora do <main>.
+    // As classes de layout ficam no invólucro, como antes ficavam no <main>.
+    <div className="min-h-screen bg-background text-foreground antialiased overflow-x-hidden">
       <Navbar />
-      <Hero />
-      <About />
-      <Formation />
-      <Approach />
-      <Services />
-      <Testimonials />
-      <Manifesto />
-      {/* Feed do Instagram desativado por enquanto — para reativar, reimportar
-          InstagramFeed, recolocar aqui, voltar o link no Navbar e o Contato para "08". */}
-      <Contact />
+      <main>
+        <Hero />
+        <About />
+        <Formation />
+        <Approach />
+        <Services />
+        <Testimonials />
+        <Manifesto />
+        {/* Feed do Instagram desativado por enquanto — para reativar, reimportar
+            InstagramFeed, recolocar aqui, voltar o link no Navbar e o Contato para "08". */}
+        <Contact />
+      </main>
       <Footer />
       <WhatsAppFloat />
       <Analytics />
-    </main>
+    </div>
   );
 }

@@ -8,8 +8,11 @@ export function Footer() {
           <img
             src={logo}
             alt="Jeyce Menezes — Psicóloga"
+            width={311}
+            height={287}
             className="h-16 w-auto object-contain"
             loading="lazy"
+            decoding="async"
           />
           <div className="flex flex-col items-center md:items-start gap-1">
             <span>&copy; {new Date().getFullYear()} Jeyce Menezes &middot; Psicóloga</span>
@@ -23,11 +26,11 @@ export function Footer() {
       </div>
 
       <div className="mx-auto max-w-6xl pb-8 text-center text-[10px] tracking-[0.12em] text-muted-foreground/70">
-        Versão de desenvolvimento por{" "}
+        Desenvolvido por{" "}
         <a
           href="https://guinc1.dev"
           target="_blank"
-          rel="noreferrer"
+          rel="noopener"
           className="text-foreground/80 underline-offset-2 transition-colors hover:text-accent-gradient hover:underline"
         >
           guinc1.dev

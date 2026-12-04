@@ -3,90 +3,270 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <title>Jeyce Menezes | Psicóloga · Abordagem Humanista · Juiz de Fora e Online</title>
+    <title>Psicóloga em Juiz de Fora e Online | Jeyce Menezes</title>
     <meta
       name="description"
-      content="Psicoterapia humanista para adultos e adolescentes com a psicóloga Jeyce Menezes (CRP 04/85851): ansiedade, insegurança, autoestima e sobrecarga emocional. Presencial em Juiz de Fora e online."
+      content="Psicoterapia humanista com a psicóloga Jeyce Menezes (CRP 04/85851) para adultos e adolescentes: ansiedade, insegurança e autoestima. Em Juiz de Fora e online."
     />
     <meta name="author" content="Jeyce Menezes" />
-    <meta property="og:title" content="Jeyce Menezes | Psicóloga · Juiz de Fora e Online" />
-    <meta property="og:url" content="/" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <link rel="canonical" href="https://www.jeycepsi.com.br/" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <!-- Fontes hospedadas no próprio site: o preload faz o título e o texto da
+         primeira dobra já chegarem com a fonte certa. Os @font-face ficam em src/styles.css. -->
+    <link rel="preload" href="/fonts/gfs-didot-v18-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-v20-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <!-- Prévia ao compartilhar o link (WhatsApp, Instagram, Facebook, LinkedIn, X).
+         URLs sempre absolutas: o WhatsApp não mostra a imagem com caminho relativo.
+         Ao trocar a imagem, troque também o nome do arquivo para furar o cache das redes. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Psicóloga Jeyce Menezes" />
+    <meta property="og:url" content="https://www.jeycepsi.com.br/" />
+    <meta property="og:title" content="Jeyce Menezes | Psicóloga em Juiz de Fora e Online" />
     <meta
       property="og:description"
       content="Um espaço de escuta acolhedor, empático e sem julgamentos para cuidar da saúde mental. Presencial em Juiz de Fora e online."
     />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
-    <!-- Imagem do preview (WhatsApp/Facebook/LinkedIn). Para o WhatsApp renderizar,
-         troque por URL ABSOLUTA quando o domínio final existir: https://dominio.com/og-image.jpg -->
-    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:image" content="https://www.jeycepsi.com.br/og-jeyce-menezes-psicologa.jpg" />
+    <meta property="og:image:secure_url" content="https://www.jeycepsi.com.br/og-jeyce-menezes-psicologa.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Jeyce Menezes — Psicóloga · CRP 04/85851" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="/og-image.jpg" />
-
-    <!-- Canonical: descomente e use a URL ABSOLUTA quando o domínio existir.
-         (Um canonical relativo ou com domínio errado prejudica o SEO, por isso fica desativado.)
-    <link rel="canonical" href="https://dominio.com/" /> -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Inter:wght@300;400;500;600&display=swap"
+    <meta name="twitter:title" content="Jeyce Menezes | Psicóloga em Juiz de Fora e Online" />
+    <meta
+      name="twitter:description"
+      content="Um espaço de escuta acolhedor, empático e sem julgamentos para cuidar da saúde mental. Presencial em Juiz de Fora e online."
     />
+    <meta name="twitter:image" content="https://www.jeycepsi.com.br/og-jeyce-menezes-psicologa.jpg" />
+    <meta name="twitter:image:alt" content="Jeyce Menezes — Psicóloga · CRP 04/85851" />
 
-    <!-- Dados estruturados (SEO local). areaServed/address ajudam a busca por psicóloga em Juiz de Fora. -->
+    <!-- Dados estruturados (schema.org): um grafo só, ligado por @id, que descreve o site,
+         a página, a profissional, o consultório (mesmo nome do Perfil da Empresa no Google)
+         e os serviços. Busca local e ferramentas de IA leem estes dados.
+         Só fatos que constam no site: sem preço, convênio, dias da semana nem notas inventadas.
+         Os textos dos serviços são cópia literal de src/components/Services.tsx: mudou lá, mude aqui.
+         Telefone igual a WHATSAPP_NUMBER em src/lib/constants.ts. -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
           {
+            "@type": "WebSite",
+            "@id": "https://www.jeycepsi.com.br/#website",
+            "url": "https://www.jeycepsi.com.br/",
+            "name": "Psicóloga Jeyce Menezes",
+            "alternateName": ["Jeyce Menezes", "Jeyce Menezes Psicóloga"],
+            "inLanguage": "pt-BR",
+            "publisher": { "@id": "https://www.jeycepsi.com.br/#consultorio" },
+            "about": { "@id": "https://www.jeycepsi.com.br/#jeyce-menezes" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://www.jeycepsi.com.br/#webpage",
+            "url": "https://www.jeycepsi.com.br/",
+            "name": "Psicóloga em Juiz de Fora e Online | Jeyce Menezes",
+            "description": "Psicoterapia humanista com a psicóloga Jeyce Menezes (CRP 04/85851) para adultos e adolescentes: ansiedade, insegurança e autoestima. Em Juiz de Fora e online.",
+            "inLanguage": "pt-BR",
+            "isPartOf": { "@id": "https://www.jeycepsi.com.br/#website" },
+            "mainEntity": { "@id": "https://www.jeycepsi.com.br/#jeyce-menezes" },
+            "about": [
+              { "@id": "https://www.jeycepsi.com.br/#jeyce-menezes" },
+              { "@id": "https://www.jeycepsi.com.br/#consultorio" }
+            ],
+            "primaryImageOfPage": { "@id": "https://www.jeycepsi.com.br/#retrato" },
+            "dateModified": "2026-12-04"
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.jeycepsi.com.br/#retrato",
+            "url": "https://www.jeycepsi.com.br/jeyce-menezes-psicologa-juiz-de-fora.jpg",
+            "contentUrl": "https://www.jeycepsi.com.br/jeyce-menezes-psicologa-juiz-de-fora.jpg",
+            "width": 960,
+            "height": 1200,
+            "caption": "Jeyce Menezes, psicóloga clínica em Juiz de Fora (CRP 04/85851)",
+            "inLanguage": "pt-BR"
+          },
+          {
             "@type": "Person",
+            "@id": "https://www.jeycepsi.com.br/#jeyce-menezes",
             "name": "Jeyce Menezes",
-            "jobTitle": "Psicóloga",
+            "givenName": "Jeyce",
+            "familyName": "Menezes",
+            "jobTitle": "Psicóloga clínica",
             "description": "Psicóloga clínica (CRP 04/85851) na abordagem humanista — Abordagem Centrada na Pessoa (ACP). Atende adultos e adolescentes em questões como ansiedade, insegurança, autoestima e sobrecarga emocional, presencial em Juiz de Fora e online.",
+            "url": "https://www.jeycepsi.com.br/",
+            "image": { "@id": "https://www.jeycepsi.com.br/#retrato" },
+            "knowsLanguage": "pt-BR",
+            "worksFor": { "@id": "https://www.jeycepsi.com.br/#consultorio" },
+            "workLocation": { "@id": "https://www.jeycepsi.com.br/#consultorio" },
+            "hasOccupation": {
+              "@type": "Occupation",
+              "name": "Psicóloga clínica",
+              "occupationLocation": {
+                "@type": "City",
+                "name": "Juiz de Fora",
+                "sameAs": "https://pt.wikipedia.org/wiki/Juiz_de_Fora"
+              }
+            },
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "CRP",
+              "name": "Registro no Conselho Regional de Psicologia de Minas Gerais",
+              "value": "04/85851"
+            },
+            "memberOf": { "@id": "https://www.jeycepsi.com.br/#crp-mg" },
             "alumniOf": {
               "@type": "CollegeOrUniversity",
               "name": "Universidade Salgado de Oliveira",
-              "address": { "@type": "PostalAddress", "addressLocality": "Juiz de Fora", "addressRegion": "MG", "addressCountry": "BR" }
+              "sameAs": "https://pt.wikipedia.org/wiki/Universidade_Salgado_de_Oliveira",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Juiz de Fora",
+                "addressRegion": "MG",
+                "addressCountry": "BR"
+              }
             },
             "hasCredential": [
-              { "@type": "EducationalOccupationalCredential", "credentialCategory": "Graduação", "name": "Psicologia" },
-              { "@type": "EducationalOccupationalCredential", "credentialCategory": "Pós-graduação", "name": "Psicologia Humanista: Abordagem Centrada na Pessoa (ACP)" },
-              { "@type": "EducationalOccupationalCredential", "credentialCategory": "Pós-graduação", "name": "Psicologia Social" },
-              { "@type": "EducationalOccupationalCredential", "credentialCategory": "Pós-graduação", "name": "Avaliação Psicológica" }
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "Registro profissional",
+                "name": "Psicóloga — CRP 04/85851",
+                "recognizedBy": { "@id": "https://www.jeycepsi.com.br/#crp-mg" }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "Graduação",
+                "name": "Psicologia",
+                "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universidade Salgado de Oliveira" }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "Pós-graduação",
+                "name": "Psicologia Humanista: Abordagem Centrada na Pessoa (ACP)"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "Pós-graduação",
+                "name": "Psicologia Social"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "Pós-graduação",
+                "name": "Avaliação Psicológica"
+              }
             ],
             "knowsAbout": [
-              "Psicologia clínica",
-              "Abordagem humanista",
-              "Abordagem Centrada na Pessoa",
-              "Psicologia social",
-              "Avaliação psicológica",
-              "Ansiedade",
-              "Insegurança",
-              "Autoestima",
+              { "@type": "Thing", "name": "Psicologia clínica", "sameAs": "https://pt.wikipedia.org/wiki/Psicologia_cl%C3%ADnica" },
+              { "@type": "Thing", "name": "Psicoterapia", "sameAs": "https://pt.wikipedia.org/wiki/Psicoterapia" },
+              { "@type": "Thing", "name": "Psicologia humanista", "sameAs": "https://pt.wikipedia.org/wiki/Psicologia_humanista" },
+              { "@type": "Thing", "name": "Abordagem Centrada na Pessoa", "sameAs": "https://pt.wikipedia.org/wiki/Abordagem_centrada_na_pessoa" },
+              { "@type": "Thing", "name": "Psicologia social", "sameAs": "https://pt.wikipedia.org/wiki/Psicologia_social" },
+              { "@type": "Thing", "name": "Avaliação psicológica", "sameAs": "https://pt.wikipedia.org/wiki/Avalia%C3%A7%C3%A3o_psicol%C3%B3gica" },
+              { "@type": "Thing", "name": "Ansiedade", "sameAs": "https://pt.wikipedia.org/wiki/Ansiedade" },
+              { "@type": "Thing", "name": "Insegurança", "sameAs": "https://pt.wikipedia.org/wiki/Inseguran%C3%A7a_emocional" },
+              { "@type": "Thing", "name": "Autoestima", "sameAs": "https://pt.wikipedia.org/wiki/Autoestima" },
               "Sobrecarga emocional"
             ],
             "sameAs": ["https://www.instagram.com/psi.jeycemenezes/"]
           },
           {
+            "@type": "Organization",
+            "@id": "https://www.jeycepsi.com.br/#crp-mg",
+            "name": "Conselho Regional de Psicologia de Minas Gerais",
+            "alternateName": ["CRP-MG", "CRP 04 (4ª Região)"],
+            "url": "https://crp04.org.br/"
+          },
+          {
             "@type": "MedicalBusiness",
+            "@id": "https://www.jeycepsi.com.br/#consultorio",
             "name": "Psicóloga Jeyce Menezes | Juiz de Fora • Online e Presencial",
-            "areaServed": "Brasil",
+            "description": "Consultório da psicóloga clínica Jeyce Menezes (CRP 04/85851): psicoterapia humanista, na Abordagem Centrada na Pessoa, para adultos e adolescentes — presencial em Juiz de Fora (MG) e online.",
+            "url": "https://www.jeycepsi.com.br/",
+            "image": [
+              "https://www.jeycepsi.com.br/jeyce-menezes-psicologa-juiz-de-fora.jpg",
+              "https://www.jeycepsi.com.br/og-jeyce-menezes-psicologa.jpg"
+            ],
+            "logo": "https://www.jeycepsi.com.br/jeyce-menezes-logo.png",
             "telephone": "+5532999243089",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "R. Mr. Moore, 170",
+              "streetAddress": "R. Mr. Moore, 170 - Centro",
               "postalCode": "36013-180",
               "addressLocality": "Juiz de Fora",
               "addressRegion": "MG",
               "addressCountry": "BR"
             },
-            "hasMap": "https://maps.app.goo.gl/GQ2KYBYPBJcCuZCP6",
-            "sameAs": ["https://www.instagram.com/psi.jeycemenezes/"]
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": -21.7594183,
+              "longitude": -43.3495451
+            },
+            "hasMap": "https://www.google.com/maps?cid=16354520490779223275",
+            "areaServed": [
+              { "@type": "City", "name": "Juiz de Fora", "sameAs": "https://pt.wikipedia.org/wiki/Juiz_de_Fora" },
+              { "@type": "Country", "name": "Brasil", "sameAs": "https://pt.wikipedia.org/wiki/Brasil" }
+            ],
+            "founder": { "@id": "https://www.jeycepsi.com.br/#jeyce-menezes" },
+            "knowsLanguage": "pt-BR",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "Agendamento",
+              "telephone": "+5532999243089",
+              "url": "https://wa.me/5532999243089",
+              "availableLanguage": "pt-BR",
+              "areaServed": "BR"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Serviços",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "@id": "https://www.jeycepsi.com.br/#servico-psicoterapia-individual",
+                    "name": "Psicoterapia Individual",
+                    "serviceType": "Psicoterapia",
+                    "description": "Encontro clínico para adultos que buscam compreender a própria experiência e viver com mais presença e sentido. Um espaço sem julgamentos e sem pressa, que respeita o seu tempo — presencial em Juiz de Fora ou online.",
+                    "provider": { "@id": "https://www.jeycepsi.com.br/#jeyce-menezes" }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "@id": "https://www.jeycepsi.com.br/#servico-ansiedade-sobrecarga-emocional",
+                    "name": "Ansiedade e Sobrecarga Emocional",
+                    "serviceType": "Psicoterapia",
+                    "description": "Acompanhamento para quem vive no ritmo da pressa, da tensão contínua ou da sensação de ter que sustentar tudo sozinho. Um processo para reconhecer seus limites, dar nome ao que pesa e voltar a respirar com mais liberdade.",
+                    "provider": { "@id": "https://www.jeycepsi.com.br/#jeyce-menezes" }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "@id": "https://www.jeycepsi.com.br/#servico-autoestima-inseguranca",
+                    "name": "Autoestima e Insegurança",
+                    "serviceType": "Psicoterapia",
+                    "description": "Para quem convive com a cobrança excessiva, a dúvida sobre si ou a dificuldade de sustentar escolhas e limites. Um percurso de elaboração e autonomia para construir uma postura mais inteira e menos dura consigo mesmo.",
+                    "provider": { "@id": "https://www.jeycepsi.com.br/#jeyce-menezes" }
+                  }
+                }
+              ]
+            },
+            "sameAs": [
+              "https://www.google.com/maps?cid=16354520490779223275",
+              "https://www.instagram.com/psi.jeycemenezes/"
+            ]
           }
         ]
       }

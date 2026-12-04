@@ -24,11 +24,16 @@ const blocks = [
 
 export function Manifesto() {
   return (
-    <section id="manifesto" className="relative py-28 md:py-40 px-6 md:px-10 bg-secondary/30">
+    <section
+      id="manifesto"
+      aria-labelledby="manifesto-titulo"
+      className="relative py-28 md:py-40 px-6 md:px-10 bg-secondary/30"
+    >
       <div className="mx-auto max-w-6xl">
         <SectionHeader eyebrow="Filosofia" index="06" className="mb-14 md:mb-20" />
 
         <motion.h2
+          id="manifesto-titulo"
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}

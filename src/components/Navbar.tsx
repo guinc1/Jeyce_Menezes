@@ -71,6 +71,8 @@ export function Navbar() {
             <img
               src={logoLight}
               alt="Jeyce Menezes — Psicóloga · CRP 04/85851"
+              width={311}
+              height={287}
               className={`h-full w-auto object-contain transition-opacity duration-500 ${
                 scrolled ? "opacity-0" : "opacity-100"
               }`}
@@ -79,6 +81,8 @@ export function Navbar() {
               src={logo}
               alt=""
               aria-hidden
+              width={311}
+              height={287}
               className={`absolute inset-y-0 left-0 h-full w-auto object-contain transition-opacity duration-500 ${
                 scrolled ? "opacity-100" : "opacity-0"
               }`}
@@ -130,7 +134,9 @@ export function Navbar() {
                 Agendar
               </a>
               <button
+                type="button"
                 aria-label="Menu"
+                aria-expanded={open}
                 className="md:hidden h-9 w-9 grid place-items-center rounded-full text-foreground"
                 onClick={() => setOpen((o) => !o)}
               >

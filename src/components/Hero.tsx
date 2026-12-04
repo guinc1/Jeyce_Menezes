@@ -17,6 +17,7 @@ export function Hero() {
     <section
       id="top"
       ref={ref}
+      aria-labelledby="top-titulo"
       className="relative h-[100svh] min-h-[640px] w-full overflow-hidden bg-ink [--hero-anchor:7rem] md:[--hero-anchor:8rem]"
     >
       <motion.div style={{ y, scale, opacity }} className="absolute inset-0">
@@ -27,6 +28,7 @@ export function Hero() {
             alt="Jeyce Menezes, psicóloga clínica — atendimento presencial em Juiz de Fora e online"
             className="h-full w-full object-cover object-center md:object-[66%_center]"
             loading="eager"
+            fetchPriority="high"
           />
         </picture>
         <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/35 to-black/85" />
@@ -57,7 +59,10 @@ export function Hero() {
             transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1], delay: 0.3 }}
             className="max-w-3xl"
           >
-            <h1 className="hero-text-shadow font-display text-background text-[clamp(2.45rem,min(6.5vw,calc((100svh_-_var(--hero-anchor))*0.1)),5.15rem)] leading-[0.95] font-medium">
+            <h1
+              id="top-titulo"
+              className="hero-text-shadow font-display text-background text-[clamp(2.45rem,min(6.5vw,calc((100svh_-_var(--hero-anchor))*0.1)),5.15rem)] leading-[0.95] font-medium"
+            >
               Um espaço seguro
               <br />
               para se escutar

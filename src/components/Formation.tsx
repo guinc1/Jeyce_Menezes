@@ -33,7 +33,11 @@ const groups: Group[] = [
 
 export function Formation() {
   return (
-    <section id="formacao" className="relative py-28 md:py-40 px-6 md:px-10 overflow-hidden">
+    <section
+      id="formacao"
+      aria-labelledby="formacao-titulo"
+      className="relative py-28 md:py-40 px-6 md:px-10 overflow-hidden"
+    >
       <div className="absolute -top-40 right-1/4 w-[60vw] h-[50vw] bg-gradient-glow pointer-events-none" />
       <div className="relative mx-auto max-w-7xl">
         <SectionHeader eyebrow="Formação" index="02" className="mb-14 md:mb-20" />
@@ -46,7 +50,10 @@ export function Formation() {
             transition={{ duration: 1, ease }}
             className="md:col-span-5 md:sticky md:top-28"
           >
-            <h2 className="font-display text-4xl md:text-5xl leading-[1.05] text-foreground">
+            <h2
+              id="formacao-titulo"
+              className="font-display text-4xl md:text-5xl leading-[1.05] text-foreground"
+            >
               Mais que corrigir o que dói,
               <br />
               <span className="italic font-light text-accent-gradient">habitar a própria história.</span>

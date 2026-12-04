@@ -37,11 +37,16 @@ const services: Service[] = [
 
 export function Services() {
   return (
-    <section id="servicos" className="relative py-28 md:py-40 px-6 md:px-10 bg-secondary/40">
+    <section
+      id="servicos"
+      aria-labelledby="servicos-titulo"
+      className="relative py-28 md:py-40 px-6 md:px-10 bg-secondary/40"
+    >
       <div className="mx-auto max-w-7xl">
         <SectionHeader eyebrow="Serviços" index="04" className="mb-14 md:mb-20" />
 
         <motion.h2
+          id="servicos-titulo"
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
